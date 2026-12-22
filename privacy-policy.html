@@ -40,14 +40,14 @@ a{color:var(--accent)}
 </nav>
 
 <h1>Privacy Policy</h1>
-<p class="meta">Effective 11 December 2026 · Applies to the GymJot app for Android and iOS and the GymJot API</p>
+<p class="meta">Effective 22 December 2026 · Applies to the GymJot app for Android and iOS and the GymJot API</p>
 
 <div class="card callout">
   <strong>The short version.</strong>
   <ul>
-    <li>GymJot is <strong>local-first</strong>. Your profile, health settings, workouts, meals, drinks, body measurements, cycle log and AI chat history are stored <strong>only on your phone</strong>. There is no GymJot account and no cloud sync.</li>
-    <li>Nothing leaves your phone unless you use an <strong>AI feature</strong> (AI Coach or the Vision Scanner). Then only what that one request needs is sent, it is processed, and it is <strong>not stored</strong> by us.</li>
-    <li>The free version shows <strong>banner ads from Google AdMob</strong>. Google receives device data such as your advertising ID for those ads (see section 4), never your health, food, workout or cycle data. We have no analytics SDK and never sell your data.</li>
+    <li>GymJot is <strong>local-first</strong>. Your profile, health settings, workouts, meals, drinks, body measurements, cycle log, plans, step counts and AI chat history are stored <strong>only on your phone</strong>. There is no GymJot account and no cloud sync.</li>
+    <li>What you enter leaves your phone only if you use an <strong>AI feature</strong> (AI Coach or the Vision Scanner). Then only what that one request needs is sent, it is processed, and it is <strong>not stored</strong> by us. A barcode you look up is sent to Open Food Facts as a number only.</li>
+    <li>The free version shows <strong>banner ads from Google AdMob</strong>. Google receives device data such as your advertising ID for those ads (see section 4), never your health, food, workout or cycle data. Google's barcode reader also sends Google technical usage data (see section 3). We never see that data, and we never sell yours.</li>
   </ul>
 </div>
 
@@ -60,6 +60,7 @@ a{color:var(--accent)}
   <li>Profile: age, gender, height, weight, goal, experience, training days, diet style, language and units.</li>
   <li>Health settings you choose to enter: pregnancy and trimester, postpartum weeks, breastfeeding, heart condition / high blood pressure, a doctor's fluid limit, PCOS, injured joints, and optional menstrual cycle tracking.</li>
   <li>Your logs: workouts, sets, personal records, meals, drinks and hydration, custom foods, body weight and measurements (waist, hips, chest, arm, thigh).</li>
+  <li>Your plans and activity: the weekly and monthly workout and meal plans you set (with any reminder times and calories you enter), which planned exercises and meals you ticked as done, and, only if you switch on the step counter, your daily step counts (the last 35 days) and the walks or runs you record (the latest 30: steps and time). Distance and energy are calculated on your phone from your height and weight.</li>
   <li>Your AI Coach chat history (the last 200 messages), any plan changes you accepted from the coach, and your AI consent choice.</li>
   <li>How many free AI messages and scans you used this month, and whether a GymJot Pro subscription is active.</li>
   <li>Settings such as theme, and an optional PIN that locks health screens (stored as a salted hash, never in plain text).</li>
@@ -86,10 +87,10 @@ a{color:var(--accent)}
 <p>To stop abuse, the server counts requests per device connection using a one-way, salted hash of the IP address. The hash is kept in memory for at most one hour and is never written to disk or logs.</p>
 
 <h3>Barcode scanning (Open Food Facts)</h3>
-<p>When you scan or type a barcode, the app sends <strong>only that barcode number</strong> to <a href="https://world.openfoodfacts.org" rel="noopener">Open Food Facts</a>, a free public food database, to find the product's nutrition values. No account, name, health data or photo is sent; like any website, Open Food Facts sees your IP address (see its <a href="https://world.openfoodfacts.org/privacy" rel="noopener">privacy policy</a>). The camera image used to read the barcode is processed on your phone and never stored or sent. Products you look up are saved on your phone so they work offline. Food data &copy; Open Food Facts contributors, available under the Open Database License (ODbL).</p>
+<p>When you scan or type a barcode, the app sends <strong>only that barcode number</strong> to <a href="https://world.openfoodfacts.org" rel="noopener">Open Food Facts</a>, a free public food database, to find the product's nutrition values. No account, name, health data or photo is sent; like any website, Open Food Facts sees your IP address (see its <a href="https://world.openfoodfacts.org/privacy" rel="noopener">privacy policy</a>). The camera image used to read the barcode is processed on your phone and never stored or sent. On Android the barcode is read by Google's ML Kit, which sends Google technical data about its own use (device model and Android version, app version, a device or installation identifier, performance figures and error codes) so that Google can maintain and improve it. It does not include the image or the barcode (see the <a href="https://policies.google.com/privacy" rel="noopener">Google Privacy Policy</a>). Products you look up are saved on your phone so they work offline. Food data &copy; Open Food Facts contributors, available under the Open Database License (ODbL).</p>
 
 <h3>Reminders</h3>
-<p>Workout, water, meal and weigh-in reminders are optional and created by your phone itself. Nothing is sent to us. When the privacy lock is on, reminders show no details on the lock screen.</p>
+<p>Workout, water, meal and weigh-in reminders, and the workout and meal times from your plan, are optional and created by your phone itself. Nothing is sent to us. When the privacy lock is on, reminders show no details on the lock screen.</p>
 
 <h3>GymJot Pro (optional subscription)</h3>
 <p>Purchases are made through <strong>Google Play</strong> (Android) or the <strong>App Store</strong> (iOS) under their terms and privacy policies. We never receive your card or payment details. The app only learns from the store which plan is active and stores that on your phone. Core tracking stays free without Pro.</p>
@@ -123,13 +124,14 @@ a{color:var(--accent)}
 <ul>
   <li><strong>Camera / photos</strong>: only when you start a scan (Vision Scanner or barcode).</li>
   <li><strong>Notifications</strong>: rest-timer alerts and the reminders you switch on.</li>
+  <li><strong>Physical activity</strong> (Android) / <strong>Motion &amp; Fitness</strong> (iOS): only if you switch on the step counter. The app reads your phone's own step counter; step counts and walks stay on your phone and are never sent to us, to Google AdMob or to anyone else. You can switch the step counter off in the app and remove the permission in your phone's settings at any time.</li>
   <li><strong>Microphone / speech recognition</strong>: only if you use voice input (logging sets or asking the AI Coach). Speech is turned into text by your phone's speech service (Google on Android, Apple on iOS); GymJot receives only the text.</li>
   <li><strong>Files</strong>: only when you import or export a CSV file you pick.</li>
   <li><strong>Advertising ID</strong> (Android): read by Google AdMob for ads. You can reset or delete it in your phone's settings.</li>
 </ul>
 
 <h2>8. Children</h2>
-<p>GymJot is not directed at children under 13 and must not be used by them. If you are under 16 in the EEA, ask a parent or guardian before using AI features.</p>
+<p>GymJot is for adults aged 18 and over. It is not directed at children or teenagers, and they must not use it.</p>
 
 <h2>9. Security</h2>
 <p>All connections use HTTPS. The server checks request sizes and rate limits, keeps its API keys in environment variables, and is built to keep no record of what you send. No system is perfectly secure, so please keep your phone's lock screen and the app's PIN enabled.</p>
@@ -140,9 +142,11 @@ a{color:var(--accent)}
   <thead><tr><th>Data type</th><th>Leaves the device?</th><th>Purpose</th><th>Stored by us?</th></tr></thead>
   <tbody>
     <tr><td>Health &amp; fitness info</td><td>Only with AI features, with consent</td><td>App functionality (AI answers)</td><td>No</td></tr>
+    <tr><td>Step counts, walks and plans</td><td>Never (stored on your phone only)</td><td>Step counter, plans</td><td>No</td></tr>
     <tr><td>Photos</td><td>Only when you scan</td><td>App functionality (scanner)</td><td>No</td></tr>
     <tr><td>Messages (AI chat text)</td><td>Only with AI Coach</td><td>App functionality</td><td>No</td></tr>
     <tr><td>Barcode numbers</td><td>Only when you scan or type one</td><td>Look up nutrition in Open Food Facts</td><td>No (the product is saved on your phone)</td></tr>
+    <tr><td>Device or other IDs and diagnostics (Google ML Kit barcode reader, Android)</td><td>Yes, sent to Google when the barcode reader is used</td><td>Analytics: keeping the barcode reader working</td><td>Not by us (Google's retention applies)</td></tr>
     <tr><td>Purchases</td><td>Handled by Google Play / App Store, not by us</td><td>GymJot Pro subscription</td><td>No (only "Pro active" on your phone)</td></tr>
     <tr><td>Device or other IDs (advertising ID), approximate location from IP, ad interactions, diagnostics</td><td>Yes, collected and shared with Google AdMob when ads load</td><td>Advertising, ad measurement, fraud prevention</td><td>Not by us (Google's retention applies)</td></tr>
     <tr><td>Precise location, contacts, payment details</td><td>Never collected</td><td>—</td><td>—</td></tr>
